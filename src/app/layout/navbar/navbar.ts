@@ -6,7 +6,7 @@ interface NavLink {
   route: string;
 }
 
-// Hoisted to module scope so the links are allocated once rather than per instance
+// Navbar menu content displayed at top of page
 const MENU_CONTENT: readonly NavLink[] = [
   {label: "About", route: "/"},
   {label: "Keystone", route: "/keystone"},
